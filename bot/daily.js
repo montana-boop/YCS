@@ -261,6 +261,60 @@ one free flight, leaving tonight, for the holidays. where?`,
 know what every gift is before you open it, or get one fewer gift but every one's a surprise.`,
   "2026-12-20": `currently obsessed sunday 🔁
 one thing you can't stop thinking about this week. song, show, recipe, anything.`,
+
+  // ---- 12/24 → 1/17 (holidays into the new year, nothing about dating) ----
+  "2026-12-24": `christmas eve check-in 🎄
+where are you right now and what are you wearing? matching pajamas, airport sweats, full glam for nobody. pics encouraged.`,
+  "2026-12-25": `merry christmas besties 🎁
+show us your day. the tree, the plate, the couch you're not leaving.
+solo or not celebrating? we want to see yours too.`,
+  "2026-12-26": `leftovers report 🍪
+what are you eating today, and is it a real meal or just cookies?`,
+  "2026-12-27": `that weird week between christmas and new year's 🫠
+what's the laziest thing you've done so far?`,
+  "2026-12-28": `best thing you watched this year? 📺
+you only get one.`,
+  "2026-12-29": `the 2026 bestie awards 🏆
+give yourself one and make up the category.`,
+  "2026-12-30": `ins and outs 📝
+one thing that's in for 2027, one thing that's out.`,
+  "2026-12-31": `sequins or asleep by 10? 🥂
+tell us the plan and drop your last selfie of 2026.`,
+  "2027-01-01": `happy new year besties ✨
+post your first photo of 2027. blurry counts.`,
+  "2027-01-02": `2027 predictions 🔮
+what's one silly thing that will definitely happen to you this year?`,
+  "2027-01-03": `anti-resolutions 🙅‍♀️
+what are you absolutely not fixing about yourself this year?`,
+  "2027-01-04": `back to reality 💻
+your first monday of the year in one gif.`,
+  "2027-01-05": `what's the last thing you googled? 🔍
+no editing, no context.`,
+  "2027-01-06": `this or that ❄️
+soup or chili. bath or shower. heated blanket or fuzzy socks.
+defend one.`,
+  "2027-01-07": `best thing you own that cost under $20? 💸
+link it if you've got it.`,
+  "2027-01-08": `finish the lyric 🎤
+drop a line from a song. the next bestie finishes it and drops a new one.`,
+  "2027-01-09": `pet tax 🐾
+send a pic. no pet? your plant, or a pet you'd steal.`,
+  "2027-01-10": `what's the chore you keep avoiding? 🧺
+do it today and come back with proof.`,
+  "2027-01-11": `would you rather ✈️
+free flights for life or free groceries for life?`,
+  "2027-01-12": `hot take tuesday 🥶
+january: underrated or should be illegal?`,
+  "2027-01-13": `five word story 📖
+your year so far in exactly 5 words.`,
+  "2027-01-14": `put us on 🎧
+one book, show, or podcast to start this weekend. reply if you've tried someone's pick.`,
+  "2027-01-15": `kid logic friday 😂
+what's something you believed for way too long as a kid?`,
+  "2027-01-16": `local tour guide 📍
+what's one spot near you that every bestie should visit?`,
+  "2027-01-17": `2027 needs a theme song 🎶
+what's yours?`,
 };
 
 // Current weekday / time / date in a timezone (DST-safe via Intl).
